@@ -1,0 +1,12 @@
+{
+    "tripName": "Mexico Beach Bonanza",
+    "traveler": {
+        "travelerName": "Michael Scott",
+        "travelerEmail": "agentMichaelScarn@dundermifflin.com",
+        "travelerPhone": 222-222-2222
+    },
+    "destination": {
+        "location": "New York City",
+        ""
+    }
+}
