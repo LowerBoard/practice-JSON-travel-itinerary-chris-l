@@ -12,9 +12,9 @@
         "arrivalDate": "1-1-2025",
         "departureDate": "1-6-2025",
         "activities": [{"title": "Jammin", "time": 8}, {"title": "Eat a Taco", "time": 7}],
-        "transportation": 
-            {"mode": "airplane"},
-            {"cost": 1000}
+        "transportation":
+           {"mode": "airplane"},
+           { "cost": 1000}
         },
 
         {
