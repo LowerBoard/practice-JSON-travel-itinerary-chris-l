@@ -3,10 +3,39 @@
     "traveler": {
         "travelerName": "Michael Scott",
         "travelerEmail": "agentMichaelScarn@dundermifflin.com",
-        "travelerPhone": 222-222-2222
+        "travelerPhone": "222-222-2222"
     },
-    "destination": {
-        "location": "New York City",
-        ""
-    }
+    "destination": 
+    [
+        {
+        "location": "Cozumel", 
+        "arrivalDate": "1-1-2025",
+        "departureDate": "1-6-2025",
+        "activities": [{"title": "Jammin", "time": 8}, {"title": "Eat a Taco", "time": 7}],
+        "transportation": 
+            {"mode": "airplane"},
+            {"cost": 1000}
+        },
+
+        {
+        "location": "Scranton", 
+        "arrivalDate": "1-7-2025",
+        "departureDate": "1-10-2025",
+        "activities": [{"title": "Parcour", "time": 8}, {"title": "Eat some Pizza by Alfredo", "time": 7}],
+        "transportation": 
+            {"mode": "car"},
+            {"cost": 60}
+        },
+
+        {
+        "location": "NYC", 
+        "arrivalDate": "1-11-2025",
+        "departureDate": "1-13-2025",
+        "activities": [{"title": "Meet with Jan", "time": 8}, {"title": "Eat a NY Slice", "time": 7}],
+        "transportation": 
+            {"mode": "airplane"},
+            {"cost": 500}
+        }
+    ]
+
 }
